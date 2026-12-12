@@ -40,6 +40,7 @@
   <test_depend>launch</test_depend>
 
   <depend>ndt_omp_ros2</depend>
+  <depend>libpcl-all-dev</depend>
 
   <export>
     <build_type>ament_cmake</build_type>
